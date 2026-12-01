@@ -2,102 +2,291 @@
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Roberta Carvalho Estética &amp; Beleza | Ribeirão Preto</title>
-<meta name="description" content="Estética e beleza em Ribeirão Preto. Design de sobrancelha, dermaplaning e cuidados com a pele. Nota 5,0 no Google. Agende pelo WhatsApp.">
+<meta name="description" content="Design de sobrancelha, dermaplaning e cuidados com a pele em Ribeirão Preto. Nota 5,0 no Google com 267 avaliações. Agende pelo WhatsApp.">
+<meta name="theme-color" content="#1f1715">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/hero.webp">
 <style>
-:root{--rose:#b9857a;--rose-d:#8f5f55;--cream:#faf5f1;--ink:#2b2321;--muted:#6f625e}
+@property --a{syntax:'<angle>';initial-value:0deg;inherits:false}
+:root{
+  --ink:#1f1715;--ink-2:#2c2220;--cream:#f8f1ec;--sand:#efe2d9;--rose:#c99486;--rose-2:#e8bfb1;--gold:#d8b27a;--muted:#8c7b75;
+  --r:22px;--pad:22px;
+  --serif:'Fraunces',Georgia,serif;--sans:'Manrope',system-ui,sans-serif;
+}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6}
-a{color:inherit}
-.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
-header{position:sticky;top:0;background:rgba(250,245,241,.92);backdrop-filter:blur(8px);z-index:10;border-bottom:1px solid #eadfd8}
-header .wrap{display:flex;justify-content:space-between;align-items:center;height:64px}
-.logo{font-family:'Cormorant Garamond',serif;font-size:1.45rem;font-weight:600;letter-spacing:.3px}
-.logo span{color:var(--rose)}
-.btn{display:inline-flex;align-items:center;gap:8px;background:var(--rose-d);color:#fff;text-decoration:none;padding:13px 22px;border-radius:999px;font-weight:600;font-size:.95rem;transition:.2s}
-.btn:hover{background:var(--ink)}
-.btn.sm{padding:9px 16px;font-size:.85rem}
-.hero{padding:80px 0 70px;background:radial-gradient(circle at 85% 20%,#f0dcd3 0,transparent 55%),radial-gradient(circle at 10% 90%,#efe3d8 0,transparent 50%)}
-.hero .tag{display:inline-block;font-size:.8rem;letter-spacing:2px;text-transform:uppercase;color:var(--rose-d);margin-bottom:16px}
-.hero h1{font-family:'Cormorant Garamond',serif;font-size:clamp(2.4rem,6vw,4rem);line-height:1.08;font-weight:600;max-width:720px}
-.hero p{font-size:1.1rem;color:var(--muted);max-width:560px;margin:20px 0 30px}
-.stars{display:flex;align-items:center;gap:10px;margin-top:28px;font-size:.95rem;color:var(--muted)}
-.stars b{color:var(--ink);font-size:1.15rem}
-.stars i{color:#d9a441;font-style:normal;letter-spacing:2px}
-section{padding:70px 0}
-h2{font-family:'Cormorant Garamond',serif;font-size:2.3rem;font-weight:600;margin-bottom:10px}
-.sub{color:var(--muted);margin-bottom:36px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
-.card{background:#fff;border:1px solid #eadfd8;border-radius:18px;padding:28px}
-.card .ic{width:44px;height:44px;border-radius:12px;background:#f3e6e0;display:grid;place-items:center;font-size:1.3rem;margin-bottom:14px}
-.card h3{font-size:1.1rem;margin-bottom:6px}
-.card p{color:var(--muted);font-size:.95rem}
-.proof{background:var(--ink);color:#f5ece7;border-radius:24px;padding:46px;display:grid;grid-template-columns:auto 1fr;gap:34px;align-items:center}
-.proof .big{font-family:'Cormorant Garamond',serif;font-size:4.6rem;line-height:1}
-.proof p{color:#cdbfb9}
-.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
-.map{border-radius:18px;overflow:hidden;border:1px solid #eadfd8;min-height:280px}
-.map iframe{width:100%;height:100%;min-height:280px;border:0}
-.cta{text-align:center;background:linear-gradient(135deg,#f0dcd3,#f7ece6);border-radius:24px;padding:60px 24px}
-footer{padding:30px 0;text-align:center;color:var(--muted);font-size:.85rem}
-.wa{position:fixed;right:18px;bottom:18px;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.18);z-index:20}
-@media(max-width:640px){.proof{grid-template-columns:1fr;text-align:center;padding:34px}header .btn{display:none}}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--cream);color:var(--ink);line-height:1.6;font-size:16px;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{width:100%;max-width:1120px;margin:0 auto;padding:0 var(--pad)}
+
+/* grain */
+.grain{position:fixed;inset:-50%;pointer-events:none;z-index:50;opacity:.06;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+/* header */
+.top{position:fixed;inset:0 0 auto 0;z-index:40;padding:14px var(--pad);display:flex;justify-content:space-between;align-items:center;transition:background .4s,backdrop-filter .4s}
+.top.solid{background:rgba(31,23,21,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.brand{font-family:var(--serif);color:#fff;font-size:1.05rem;letter-spacing:.2px;line-height:1.1}
+.brand small{display:block;font-family:var(--sans);font-size:.62rem;letter-spacing:3px;text-transform:uppercase;opacity:.7;margin-top:3px}
+.top .pill{font-size:.8rem;padding:9px 14px}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:#fff;color:var(--ink);font-weight:600;font-size:.98rem;padding:16px 24px;border-radius:999px;position:relative;isolation:isolate;transition:transform .25s}
+.btn:active{transform:scale(.97)}
+.btn.glow::before{content:"";position:absolute;inset:-2px;border-radius:inherit;z-index:-1;
+  background:conic-gradient(from var(--a),var(--rose-2),var(--gold),#fff,var(--rose),var(--rose-2));animation:spin 4s linear infinite;filter:blur(.5px)}
+.btn.glow::after{content:"";position:absolute;inset:0;border-radius:inherit;background:#fff;z-index:-1}
+.btn.dark{background:var(--ink);color:#fff}.btn.dark::after{background:var(--ink)}
+.pill{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(255,255,255,.35);color:#fff;border-radius:999px;font-weight:600}
+@keyframes spin{to{--a:360deg}}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--ink)}
+.hero .bg{position:absolute;inset:0;background:url(img/hero.webp) center/cover no-repeat;transform:scale(1.08);animation:kb 18s ease-out forwards}
+@keyframes kb{to{transform:scale(1)}}
+.hero .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(31,23,21,.15) 0%,rgba(31,23,21,.25) 40%,rgba(31,23,21,.92) 88%)}
+.blob{position:absolute;border-radius:50%;filter:blur(60px);opacity:.55;mix-blend-mode:soft-light;animation:float 14s ease-in-out infinite alternate}
+.b1{width:70vw;height:70vw;background:var(--rose);top:-10%;left:-20%}
+.b2{width:60vw;height:60vw;background:var(--gold);bottom:10%;right:-25%;animation-delay:-6s}
+@keyframes float{to{transform:translate(12%,8%) scale(1.15)}}
+.hero .in{position:relative;padding:120px var(--pad) 40px;width:100%;max-width:1120px;margin:0 auto}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.7rem;letter-spacing:3px;text-transform:uppercase;opacity:.85;margin-bottom:18px}
+.eyebrow::before{content:"";width:26px;height:1px;background:currentColor}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(2.5rem,11vw,5.2rem);line-height:1.02;letter-spacing:-.02em}
+h1 em{font-style:italic;color:var(--rose-2)}
+.hero p{margin:18px 0 28px;max-width:30ch;opacity:.86;font-size:1.02rem}
+.cta-row{display:flex;flex-direction:column;gap:12px}
+.cta-row .btn{width:100%}
+.micro{font-size:.78rem;opacity:.7;text-align:center}
+.rating{margin-top:30px;display:flex;align-items:center;gap:12px;padding-top:20px;border-top:1px solid rgba(255,255,255,.18)}
+.rating b{font-family:var(--serif);font-size:2rem;font-weight:400;line-height:1}
+.rating .st{color:var(--gold);letter-spacing:2px;font-size:.85rem}
+.rating span{font-size:.82rem;opacity:.8;line-height:1.35}
+
+/* sections */
+section{padding:80px 0}
+.kicker{font-size:.7rem;letter-spacing:3px;text-transform:uppercase;color:var(--rose);margin-bottom:12px;display:block}
+h2{font-family:var(--serif);font-weight:400;font-size:clamp(2rem,8vw,3.4rem);line-height:1.05;letter-spacing:-.015em}
+h2 em{font-style:italic;color:var(--rose)}
+.lead{color:var(--muted);margin-top:14px;max-width:34ch}
+
+/* treatments */
+.treat{display:grid;gap:18px;margin-top:36px}
+.tcard{position:relative;border-radius:var(--r);overflow:hidden;isolation:isolate;background:var(--ink);color:#fff;min-height:420px;display:flex;align-items:flex-end}
+.tcard::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1.5px;z-index:3;pointer-events:none;
+  background:conic-gradient(from var(--a),transparent 0 70%,var(--rose-2) 80%,var(--gold) 88%,transparent 95%);
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:spin 6s linear infinite}
+.tcard img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.tcard::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,transparent 35%,rgba(31,23,21,.9))}
+.tcard:hover img{transform:scale(1.05)}
+.tcard .body{padding:26px}
+.tcard .n{font-family:var(--serif);font-style:italic;color:var(--rose-2);font-size:.95rem}
+.tcard h3{font-family:var(--serif);font-weight:400;font-size:1.7rem;line-height:1.1;margin:6px 0 8px}
+.tcard p{font-size:.95rem;opacity:.82}
+.tcard.plain{min-height:auto;background:var(--ink-2)}
+.tcard.plain::after{display:none}
+.tcard.plain .body{padding:30px 26px}
+.tag{display:inline-block;margin-top:14px;font-size:.78rem;border:1px solid rgba(255,255,255,.25);padding:6px 12px;border-radius:999px}
+
+/* quote */
+.quote{background:var(--ink);color:#fff;position:relative;overflow:hidden}
+.quote .blob{opacity:.35;mix-blend-mode:screen}
+.quote .q{position:relative;font-family:var(--serif);font-size:clamp(1.6rem,7vw,2.8rem);line-height:1.18;font-weight:400;letter-spacing:-.01em}
+.quote .q::before{content:"“";display:block;font-size:4rem;line-height:.6;color:var(--rose)}
+.quote .src{position:relative;margin-top:22px;font-size:.85rem;opacity:.7}
+.stats{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:40px}
+.stat{border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:20px;background:rgba(255,255,255,.03)}
+.stat b{display:block;font-family:var(--serif);font-weight:400;font-size:2.4rem;line-height:1}
+.stat span{font-size:.8rem;opacity:.7}
+
+/* steps */
+.steps{margin-top:34px;display:grid;gap:0;counter-reset:s}
+.step{display:grid;grid-template-columns:44px 1fr;gap:16px;padding:22px 0;border-top:1px solid var(--sand)}
+.step:last-child{border-bottom:1px solid var(--sand)}
+.step i{counter-increment:s;font-style:normal;font-family:var(--serif);font-size:1.1rem;color:var(--rose);width:44px;height:44px;border-radius:50%;border:1px solid var(--rose-2);display:grid;place-items:center}
+.step i::before{content:counter(s,decimal-leading-zero)}
+.step h3{font-size:1.05rem;font-weight:600}
+.step p{color:var(--muted);font-size:.95rem}
+
+/* faq */
+details{border-top:1px solid var(--sand);padding:20px 0}
+details:last-of-type{border-bottom:1px solid var(--sand)}
+summary{list-style:none;cursor:pointer;font-weight:600;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:var(--serif);font-size:1.4rem;line-height:1;color:var(--rose);transition:transform .3s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--muted);margin-top:10px;font-size:.95rem}
+.faq{margin-top:30px}
+
+/* visit */
+.visit{display:grid;gap:18px;margin-top:32px}
+.info{background:#fff;border-radius:var(--r);padding:26px;border:1px solid var(--sand)}
+.info dt{font-size:.7rem;letter-spacing:2px;text-transform:uppercase;color:var(--rose);margin-top:16px}
+.info dt:first-child{margin-top:0}
+.info dd{font-size:1rem}
+.map{border-radius:var(--r);overflow:hidden;min-height:300px;border:1px solid var(--sand)}
+.map iframe{width:100%;height:100%;min-height:300px;border:0;filter:sepia(.25) saturate(.8)}
+
+/* final */
+.final{position:relative;overflow:hidden;background:var(--ink);color:#fff;border-radius:28px;margin:0 var(--pad);padding:56px 26px;text-align:center}
+.final .blob{opacity:.5;mix-blend-mode:screen}
+.final h2{position:relative}
+.final p{position:relative;opacity:.8;margin:14px auto 28px;max-width:30ch}
+.final .btn{position:relative;width:100%}
+footer{padding:40px var(--pad) 110px;text-align:center;color:var(--muted);font-size:.78rem}
+
+/* sticky mobile cta */
+.dock{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:45;display:flex;gap:10px;transform:translateY(140%);transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.dock.on{transform:none}
+.dock .btn{flex:1;box-shadow:0 14px 40px rgba(31,23,21,.35)}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(24px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+
+/* >= tablet/desktop */
+@media(min-width:760px){
+  :root{--pad:40px}
+  .cta-row{flex-direction:row;align-items:center}.cta-row .btn{width:auto}.micro{text-align:left}
+  .hero .in{padding-bottom:70px}
+  .hero p{max-width:40ch;font-size:1.1rem}
+  .treat{grid-template-columns:repeat(2,1fr)}
+  .tcard.plain{grid-column:1/-1}
+  .stats{grid-template-columns:repeat(3,1fr)}
+  .steps{grid-template-columns:repeat(3,1fr);gap:28px}
+  .step{grid-template-columns:1fr;border:0!important;padding:0}
+  .visit{grid-template-columns:1fr 1.3fr}
+  .final{max-width:1040px;margin:0 auto;padding:80px 40px}.final .btn{width:auto}
+  .dock{display:none}
+  section{padding:110px 0}
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:end}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 </style>
 </head>
 <body>
-<header><div class="wrap">
-<div class="logo">Roberta Carvalho <span>Estética</span></div>
-<a class="btn sm" href="https://wa.me/5516982655914?text=Ol%C3%A1%2C%20vi%20o%20site%20e%20quero%20agendar%20um%20hor%C3%A1rio" target="_blank">Agendar horário</a>
-</div></header>
+<div class="grain" aria-hidden="true"></div>
 
-<section class="hero"><div class="wrap">
-<span class="tag">Estética &amp; Beleza · Ribeirão Preto</span>
-<h1>Cuidado de verdade com a sua pele e o seu olhar.</h1>
-<p>Atendimento personalizado em design de sobrancelha, dermaplaning e cuidados estéticos, num espaço pensado para você se sentir bem.</p>
-<a class="btn" href="https://wa.me/5516982655914?text=Ol%C3%A1%2C%20vi%20o%20site%20e%20quero%20agendar%20um%20hor%C3%A1rio" target="_blank">Agendar pelo WhatsApp →</a>
-<div class="stars"><i>★★★★★</i><b>5,0</b> no Google · 267 avaliações</div>
-</div></section>
+<header class="top" id="top">
+  <a href="#" class="brand">Roberta Carvalho<small>Estética &amp; Beleza</small></a>
+  <a class="pill top-cta" href="https://wa.me/5516982655914?text=Ol%C3%A1%20Roberta!%20Vi%20o%20site%20e%20quero%20agendar." target="_blank" rel="noopener">Agendar</a>
+</header>
 
-<section><div class="wrap">
-<h2>Procedimentos</h2>
-<p class="sub">Fale com a Roberta pelo WhatsApp para saber valores e horários disponíveis.</p>
-<div class="grid">
-<div class="card"><div class="ic">✦</div><h3>Design de sobrancelha</h3><p>Desenho pensado para o formato do seu rosto, valorizando o olhar de forma natural.</p></div>
-<div class="card"><div class="ic">◌</div><h3>Dermaplaning</h3><p>Esfoliação que remove células mortas e penugem, deixando a pele lisa e uniforme.</p></div>
-<div class="card"><div class="ic">❀</div><h3>Cuidados com a pele</h3><p>Tratamentos estéticos para uma pele mais saudável e com viço. Consulte as opções.</p></div>
+<main>
+<section class="hero" style="padding:0">
+  <div class="bg" role="img" aria-label="Sala de atendimento com maca e luz suave (imagem ilustrativa)"></div>
+  <div class="blob b1" aria-hidden="true"></div><div class="blob b2" aria-hidden="true"></div>
+  <div class="shade" aria-hidden="true"></div>
+  <div class="in">
+    <span class="eyebrow">Ribeirão Preto · SP</span>
+    <h1>Seu olhar,<br><em>no detalhe.</em></h1>
+    <p>Design de sobrancelha, dermaplaning e cuidados com a pele, com atendimento feito com calma e atenção.</p>
+    <div class="cta-row">
+      <a class="btn glow" href="https://wa.me/5516982655914?text=Ol%C3%A1%20Roberta!%20Vi%20o%20site%20e%20quero%20agendar." target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
+      <span class="micro">Resposta direto com a Roberta · sem compromisso</span>
+    </div>
+    <div class="rating">
+      <b>5,0</b>
+      <div><div class="st">★★★★★</div><span>267 avaliações no Google</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="procedimentos">
+  <div class="wrap">
+    <div class="split rv">
+      <div><span class="kicker">Procedimentos</span><h2>O que as clientes <em>mais procuram.</em></h2></div>
+      <p class="lead">Cada atendimento começa entendendo o seu rosto e o que você quer realçar.</p>
+    </div>
+    <div class="treat">
+      <article class="tcard rv">
+        <img src="img/sobrancelha.webp" alt="Design de sobrancelha sendo feito (imagem ilustrativa)" loading="lazy" width="600" height="600">
+        <div class="body"><span class="n">01</span><h3>Design de sobrancelha</h3><p>Desenho pensado para o formato do seu rosto. Olhar mais definido, sem ficar artificial.</p></div>
+      </article>
+      <article class="tcard rv">
+        <img src="img/dermaplaning.webp" alt="Cuidado com a pele do rosto (imagem ilustrativa)" loading="lazy" width="600" height="600">
+        <div class="body"><span class="n">02</span><h3>Dermaplaning</h3><p>Remove células mortas e a penugem. Pele lisa, uniforme e pronta pra maquiagem.</p></div>
+      </article>
+      <article class="tcard plain rv">
+        <div class="body"><span class="n">03</span><h3>Outros cuidados com a pele</h3><p>Quer saber se tem o procedimento que você procura? Pergunta pelo WhatsApp que a Roberta te explica.</p><span class="tag">Valores e horários pelo WhatsApp</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="quote">
+  <div class="blob b1" aria-hidden="true"></div>
+  <div class="wrap">
+    <span class="kicker rv" style="position:relative">Quem já foi, voltou</span>
+    <p class="q rv">Realizei design de sobrancelha e dermaplaning e amei o resultado!!</p>
+    <p class="src rv">Avaliação de cliente no Google</p>
+    <div class="stats">
+      <div class="stat rv"><b>5,0</b><span>nota no Google</span></div>
+      <div class="stat rv"><b>267</b><span>avaliações</span></div>
+      <div class="stat rv" style="grid-column:1/-1"><a href="https://www.google.com/maps/search/Roberta+Carvalho+Est%C3%A9tica+%26+Beleza+Ribeir%C3%A3o+Preto" target="_blank" rel="noopener" style="text-decoration:underline;text-underline-offset:4px">Ler todas as avaliações →</a></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="rv"><span class="kicker">Como funciona</span><h2>Agendar leva <em>um minuto.</em></h2></div>
+    <div class="steps">
+      <div class="step rv"><i></i><div><h3>Chama no WhatsApp</h3><p>Diz qual procedimento você quer. A Roberta responde direto.</p></div></div>
+      <div class="step rv"><i></i><div><h3>Escolhe o horário</h3><p>Combina o dia que encaixa na sua rotina.</p></div></div>
+      <div class="step rv"><i></i><div><h3>É só chegar</h3><p>Atendimento com calma, no endereço abaixo.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="rv"><span class="kicker">Dúvidas</span><h2>Perguntas <em>frequentes.</em></h2></div>
+    <div class="faq rv">
+      <details><summary>Quanto custa cada procedimento?</summary><p>Os valores são passados pelo WhatsApp, junto com os horários disponíveis.</p></details>
+      <details><summary>Preciso agendar antes?</summary><p>Sim. Chama no WhatsApp e combina o melhor dia e horário pra você.</p></details>
+      <details><summary>Posso fazer sobrancelha e dermaplaning no mesmo dia?</summary><p>Pergunta pra Roberta ao agendar. Ela te orienta sobre a melhor combinação pra sua pele.</p></details>
+      <details><summary>Onde fica?</summary><p>R. Maestro Inácio Stábile, 670, em Ribeirão Preto. O mapa está logo abaixo.</p></details>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="rv"><span class="kicker">Visite</span><h2>Onde <em>estamos.</em></h2></div>
+    <div class="visit">
+      <dl class="info rv">
+        <dt>Endereço</dt><dd>R. Maestro Inácio Stábile, 670<br>Ribeirão Preto · SP</dd>
+        <dt>WhatsApp</dt><dd><a href="https://wa.me/5516982655914" target="_blank" rel="noopener">(16) 98265-5914</a></dd>
+        <dt>Horário</dt><dd>Combine o seu pelo WhatsApp</dd>
+      </dl>
+      <div class="map rv"><iframe title="Mapa" loading="lazy" src="https://maps.google.com/maps?q=R.%20Maestro%20In%C3%A1cio%20St%C3%A1bile%2C%20670%2C%20Ribeir%C3%A3o%20Preto&output=embed"></iframe></div>
+    </div>
+  </div>
+</section>
+
+<div class="final rv">
+  <div class="blob b2" aria-hidden="true"></div>
+  <h2>Bora cuidar <em>de você?</em></h2>
+  <p>Manda uma mensagem e garante seu horário com a Roberta.</p>
+  <a class="btn glow" href="https://wa.me/5516982655914?text=Ol%C3%A1%20Roberta!%20Vi%20o%20site%20e%20quero%20agendar." target="_blank" rel="noopener">Quero agendar</a>
 </div>
-</div></section>
+</main>
 
-<section style="padding-top:0"><div class="wrap">
-<div class="proof">
-<div class="big">5,0</div>
-<div><h2 style="color:#fff;font-size:1.9rem">267 clientes avaliaram no Google</h2><p>Nota máxima de quem já passou pelo atendimento. <a href="https://www.google.com/maps/search/Roberta+Carvalho+Est%C3%A9tica+%26+Beleza+Ribeir%C3%A3o+Preto" target="_blank" style="color:#f0dcd3">Ver avaliações no Google →</a></p></div>
-</div>
-</div></section>
+<footer>© Roberta Carvalho Estética &amp; Beleza · Ribeirão Preto · SP<br>Imagens ilustrativas</footer>
 
-<section style="padding-top:0"><div class="wrap">
-<h2>Onde estamos</h2>
-<p class="sub">R. Maestro Inácio Stábile, 670 · Ribeirão Preto - SP</p>
-<div class="info">
-<div class="card"><h3>📍 Endereço</h3><p>R. Maestro Inácio Stábile, 670<br>Ribeirão Preto - SP</p><br>
-<h3>📞 WhatsApp</h3><p><a href="https://wa.me/5516982655914" target="_blank">(16) 98265-5914</a></p><br>
-<h3>🕒 Horário</h3><p>Consulte os horários disponíveis pelo WhatsApp.</p></div>
-<div class="map"><iframe loading="lazy" src="https://maps.google.com/maps?q=R.%20Maestro%20In%C3%A1cio%20St%C3%A1bile%2C%20670%2C%20Ribeir%C3%A3o%20Preto&output=embed"></iframe></div>
-</div>
-</div></section>
+<div class="dock" id="dock"><a class="btn dark glow" href="https://wa.me/5516982655914?text=Ol%C3%A1%20Roberta!%20Vi%20o%20site%20e%20quero%20agendar." target="_blank" rel="noopener">Agendar pelo WhatsApp</a></div>
 
-<section style="padding-top:0"><div class="wrap">
-<div class="cta">
-<h2>Que tal agendar o seu horário?</h2>
-<p class="sub" style="margin-bottom:24px">Responda rapidinho pelo WhatsApp.</p>
-<a class="btn" href="https://wa.me/5516982655914?text=Ol%C3%A1%2C%20vi%20o%20site%20e%20quero%20agendar%20um%20hor%C3%A1rio" target="_blank">Falar com a Roberta</a>
-</div>
-</div></section>
-
-<footer>© Roberta Carvalho Estética &amp; Beleza · Ribeirão Preto - SP</footer>
-<a class="wa" href="https://wa.me/5516982655914" target="_blank" aria-label="WhatsApp"><svg width="28" height="28" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.2-.7-2.7-1.1-4.4-3.8-4.5-4-.1-.2-1.1-1.4-1.1-2.7s.7-1.9.9-2.2c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg></a>
+<script>
+const top_=document.getElementById('top'),dock=document.getElementById('dock');
+addEventListener('scroll',()=>{const y=scrollY;top_.classList.toggle('solid',y>40);dock.classList.toggle('on',y>innerHeight*.7)},{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
 </body>
 </html>
