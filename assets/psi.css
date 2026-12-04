@@ -1,0 +1,38 @@
+/* extras das páginas de psicologia: mobile first */
+.sec{padding:64px 0}
+.hero{position:relative;overflow:hidden;background:radial-gradient(70% 50% at 85% 8%,var(--glow),transparent 70%)}
+.fx{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.hero>.wrap{position:relative;z-index:1}
+.rot{padding:44px 0 8px}
+.rot p{font-family:var(--display);font-weight:var(--dw,500);letter-spacing:var(--track,-.02em);font-size:clamp(26px,6.4vw,46px);line-height:1.12;max-width:20ch;text-wrap:balance}
+.rw{display:inline-block;transition:opacity .3s ease,transform .3s ease}
+.rw.out{opacity:0;transform:translateY(10px)}
+.cards{display:grid;gap:12px;margin-top:8px}
+.card{position:relative;padding:22px;border:1px solid var(--rule);background:var(--surface);overflow:hidden;isolation:isolate}
+.card::before{content:"";position:absolute;inset:0;z-index:-1;opacity:0;transition:opacity .35s;background:radial-gradient(240px circle at var(--mx,50%) var(--my,0%),var(--glow),transparent 72%)}
+.card:hover::before,.card.on::before{opacity:1}
+.card b{display:block;font-size:18px;font-weight:600;margin-bottom:6px}
+.card span{color:var(--muted);font-size:16px}
+.bandimg{padding:16px 0 0}
+.bandimg .fr{width:calc(80% + 20% * var(--p,1));margin:0 auto;aspect-ratio:5/4;overflow:hidden;border-radius:calc(28px * (1 - var(--p,1)));background:var(--surface)}
+.bandimg figcaption{max-width:1200px;margin:10px auto 0;padding:0 20px;font-size:13px;color:var(--muted)}
+.first p{max-width:52ch;color:var(--muted);margin-top:22px}
+.sigilo{background:var(--band);color:var(--band-ink);padding:72px 0;position:relative;overflow:hidden}
+.sigilo::before{content:"";position:absolute;width:520px;height:520px;right:-180px;top:-200px;border-radius:50%;background:radial-gradient(circle,var(--glow),transparent 68%);opacity:.18;pointer-events:none}
+.sigilo .wrap{position:relative}
+.sigilo h2{max-width:14ch}
+.sigilo p{max-width:48ch;font-size:18px;opacity:.92}
+.sigilo p+p{margin-top:14px;font-size:16px;opacity:.78}
+.about p{max-width:48ch}
+.about .crp{display:block;margin-top:16px;font-weight:600}
+.faq{border-top:1px solid var(--rule)}
+.faq details{border-bottom:1px solid var(--rule)}
+.faq summary{list-style:none;cursor:pointer;position:relative;padding:18px 44px 18px 0;min-height:56px;font-weight:600;font-size:17px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:4px;top:50%;transform:translateY(-50%);font-size:26px;font-weight:400;transition:transform .25s ease}
+.faq details[open] summary::after{transform:translateY(-50%) rotate(45deg)}
+.faq details p{padding:0 0 20px;color:var(--muted);max-width:56ch}
+.hours{margin-top:14px}
+.crp-foot{font-size:13px;opacity:.85}
+@media(min-width:720px){.sec{padding:96px 0}.cards{grid-template-columns:1fr 1fr}.card:last-child{grid-column:1/-1}.bandimg .fr{aspect-ratio:16/8}.sigilo{padding:110px 0}}
+@media(prefers-reduced-motion:reduce){.rw,.card::before{transition:none}}
